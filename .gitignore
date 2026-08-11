@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Local/private project data
+audios/
+SOLUTION/
+solutions/
+whisper/
+
+# Generated files
+embeddings.joblib
+output.json
+prompt.txt
+response.txt
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# OS files
+.DS_Store
+Thumbs.db
